@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://velofy.co/classy-fonts/"><picture>
+  <a href="https://github.com/velofy/classy-fonts/tree/main/docs"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/velofy/classy-fonts/main/assets/tile-dark.svg">
     <img alt="Classy Fonts" src="https://raw.githubusercontent.com/velofy/classy-fonts/main/assets/tile-light.svg" width="360">
   </picture></a>
@@ -9,8 +9,8 @@
 
 A cabinet of **324 free typefaces**, split by licence, with a live specimen gallery.
 
-**Docs and live gallery:** https://velofy.co/classy-fonts/
-**Gallery:** https://velofy.co/classy-fonts/gallery/
+**Docs and live gallery:** https://github.com/velofy/classy-fonts/tree/main/docs
+**Gallery:** https://velofy.github.io/classy-fonts/
 
 Fonts were gathered with [curl_reap](https://github.com/anishfyi/curl_reap).
 
@@ -40,7 +40,7 @@ Download an OFL family from [`fonts/`](fonts/), or load it in CSS from the publi
 }
 ```
 
-Read the family's `OFL.txt` first. See [Using the fonts](https://velofy.co/classy-fonts/using-the-fonts/).
+Read the family's `OFL.txt` first. See [Using the fonts](docs/using-the-fonts.md).
 
 ## Why some fonts are links, not files
 
@@ -50,27 +50,26 @@ The rule here: vendor a font file only when its licence grants redistribution (O
 
 ## Documentation
 
-- [Overview](https://velofy.co/classy-fonts/)
-- [Using the fonts](https://velofy.co/classy-fonts/using-the-fonts/)
-- [Licences](https://velofy.co/classy-fonts/licences/)
-- [How the collection was gathered](https://velofy.co/classy-fonts/how-it-was-gathered/)
-- [Data format](https://velofy.co/classy-fonts/data-format/)
-- [Project status](https://velofy.co/classy-fonts/project-status/)
+- [Overview](docs/README.md)
+- [Using the fonts](docs/using-the-fonts.md)
+- [Licences](docs/licences.md)
+- [How the collection was gathered](docs/how-it-was-gathered.md)
+- [Data format](docs/data-format.md)
+- [Project status](docs/project-status.md)
 
 ## Layout
 
 ```text
 classy-fonts/
-  index.html            redirect to velofy.co/classy-fonts/
-  404.html              same redirect for old links
-  assets/               styles, script and @font-face CSS of the original gallery
+  index.html            the live specimen gallery
+  assets/               styles, script and @font-face CSS of the gallery
   data/fonts.json       the catalogue manifest
   fonts/<slug>/         vendored OFL families (woff2, ttf, OFL.txt)
   specimens/personal/   specimen images for personal-use faces
   scripts/              the build pipeline
 ```
 
-The gallery on velofy.co loads `data/`, `fonts/` and `specimens/` from this repository through jsDelivr, so keep those paths in place.
+The gallery loads `data/`, `fonts/` and `specimens/` from this repository, so keep those paths in place.
 
 ## Rebuilding
 
