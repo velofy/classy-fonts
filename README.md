@@ -93,3 +93,5 @@ If you are a designer and want a face removed or a credit corrected, [open an is
 - **Site code** (HTML, CSS, JS and build scripts) is MIT; see [`LICENSE`](LICENSE). The MIT grant does not extend to any font.
 
 Nothing here is sold or relicensed.
+
+Made by [Velofy](https://velofy.co/). Co-founder: [Anish Kr Singh](https://anishfyi.com/).
